@@ -446,7 +446,7 @@ Mój numer telefonu: ${formData.phone}`;
             className="hero-text"
           >
             <motion.span variants={staggerItem} className="hero-badge">Rzemiosło z Serca • Racibórz</motion.span>
-            <h1 className="sr-only">Super Irek – Złota Rączka Racibórz: drobne remonty, montaż mebli, naprawy hydrauliczne i elektryczne</h1>
+            <h1 className="sr-only">Złota rączka Racibórz – montaż mebli i drobne naprawy</h1>
             <motion.div variants={staggerItem} className="slogan-rotator">
               <AnimatePresence mode="wait">
                 <motion.p

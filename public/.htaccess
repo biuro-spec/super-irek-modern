@@ -40,6 +40,8 @@ Options -Indexes
   <FilesMatch "\.html$">
     Header set Cache-Control "no-cache, no-store, must-revalidate"
   </FilesMatch>
+  # HSTS: przegladarka po pierwszej wizycie sama wchodzi po https
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
 </IfModule>
 
 # Kompresja gzip
